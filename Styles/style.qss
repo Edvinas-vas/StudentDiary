@@ -1,0 +1,280 @@
+/* Main window */
+#loginWindow {
+    background-color: #f3f5f9;
+}
+
+/* Title */
+#loginTitle {
+    color: #202b3c;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#loginSubtitle {
+    color: #7b8494;
+    font-size: 13px;
+}
+
+/* Labels */
+QLabel {
+    color: #344054;
+    font-size: 13px;
+}
+
+/* Input fields */
+QLineEdit {
+    background-color: white;
+    color: #202b3c;
+    border: 1px solid #d8dee9;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #4778e6;
+}
+
+/* Login button */
+#loginButton {
+    background-color: #4778e6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#loginButton:hover {
+    background-color: #3868d5;
+}
+
+#loginButton:pressed {
+    background-color: #2d58bd;
+}
+
+/* Guest button */
+#guestButton {
+    background-color: transparent;
+    color: #4778e6;
+    border: 1px solid #d8dee9;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 13px;
+}
+
+#guestButton:hover {
+    background-color: #e9efff;
+    border-color: #4778e6;
+}
+
+/* Separator */
+#loginSeparator {
+    color: #d8dee9;
+}
+
+#dashboardCard {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#dashboardValue {
+    color: #2563EB;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#welcomeLabel {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#pagePlaceholder {
+    font-size: 18px;
+    color: #64748B;
+}
+
+QTableWidget {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DBEAFE;
+    selection-color: #1E293B;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QHeaderView::section {
+    background-color: #F1F5F9;
+    color: #334155;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}
+
+#sectionTitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+
+/* Main window */
+
+QMainWindow {
+    background-color: #F8FAFC;
+    color: #1E293B;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+/* Sidebar */
+
+#sidebar {
+    background-color: #3C5AB8;
+    border: none;
+}
+
+#logoLabel {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+#sidebarLogo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+QPushButton[class="sidebarButton"] {
+    background-color: transparent;
+    color: #CBD5E1;
+    border: none;
+    border-radius: 8px;
+    text-align: left;
+    padding: 12px 16px;
+    margin: 3px 10px;
+}
+
+QPushButton[class="sidebarButton"]:hover {
+    background-color: #1E3A8A;
+    color: white;
+}
+
+QPushButton[class="sidebarButton"][active="true"] {
+    background-color: #2563EB;
+    color: white;
+    font-weight: bold;
+}
+
+/* Header */
+
+#pageTitle {
+    color: #0F172A;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#userNameLabel {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Buttons */
+
+QPushButton {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+}
+
+QPushButton:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton:pressed {
+    background-color: #1E40AF;
+}
+
+/* Inputs */
+
+QLineEdit, QComboBox, QSpinBox, QTextEdit {
+    background-color: white;
+    color: #1E293B;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    padding: 9px;
+    selection-background-color: #2563EB;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QTextEdit:focus {
+    border: 1px solid #2563EB;
+}
+
+/* Tables */
+
+QTableWidget {
+    background-color: white;
+    alternate-background-color: #F8FAFC;
+    color: #1E293B;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    gridline-color: #E2E8F0;
+    selection-background-color: #DBEAFE;
+    selection-color: #1E293B;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QHeaderView::section {
+    background-color: #F1F5F9;
+    color: #334155;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+}
+
+/* Dashboard */
+
+#dashboardCard {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#dashboardValue {
+    color: #2563EB;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#welcomeLabel {
+    color: #0F172A;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#sectionTitle {
+    color: #1E293B;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#pagePlaceholder {
+    color: #64748B;
+    font-size: 18px;
+}

@@ -1,0 +1,23 @@
+
+# Build files
+cmake-build-*/
+build/
+
+# CLion
+.idea/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+
+# Temporary files
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
